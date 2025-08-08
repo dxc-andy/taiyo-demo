@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="Taiyo Core Variables" language="en" table="x_thl_00_000_00001_tr_core_variables">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>Taiyo Core Variables</label>
+            <language>en</language>
+            <name>x_thl_00_000_00001_tr_core_variables</name>
+            <plural>Taiyo Core Variables</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>andi.shan@grcore.com</sys_created_by>
+            <sys_created_on>2025-08-08 03:43:23</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Taiyo Core Variables</sys_name>
+            <sys_package display_value="貸与物" source="x_thl_00_000_00001">14f093b32b0fe2100079f9355e91bf93</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="貸与物">14f093b32b0fe2100079f9355e91bf93</sys_scope>
+            <sys_update_name>sys_documentation_x_thl_00_000_00001_tr_core_variables__en</sys_update_name>
+            <sys_updated_by>andi.shan@grcore.com</sys_updated_by>
+            <sys_updated_on>2025-08-08 03:43:23</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

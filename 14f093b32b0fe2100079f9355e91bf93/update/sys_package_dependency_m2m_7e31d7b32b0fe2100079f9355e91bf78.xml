@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="PHD Core" source="x_thl_phd_core">951ca21e2b5ea2105262fd69fe91bf37</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>andi.shan@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-06 06:49:43</sys_created_on>
+        <sys_id>7e31d7b32b0fe2100079f9355e91bf78</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="貸与物" source="x_thl_00_000_00001">14f093b32b0fe2100079f9355e91bf93</sys_package>
+        <sys_updated_by>andi.shan@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-06 06:49:43</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

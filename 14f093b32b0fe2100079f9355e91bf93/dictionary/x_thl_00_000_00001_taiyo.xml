@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="b63197b32b0fe2100079f9355e91bfcf" extends="x_thl_phd_core_tr_base" label="Taiyo" max_length="40" name="x_thl_00_000_00001_taiyo" type="collection"/>
+</database>

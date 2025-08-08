@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <answer>Taiyo Task</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>Taiyo Task</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="Task" name="Task">ad9d442bdb232110366e044cd396197d</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>andi.shan@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-08 03:44:10</sys_created_on>
+        <sys_id>9cf978e82b5766100079f9355e91bf8f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Taiyo Task</sys_name>
+        <sys_package display_value="貸与物" source="x_thl_00_000_00001">14f093b32b0fe2100079f9355e91bf93</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="貸与物">14f093b32b0fe2100079f9355e91bf93</sys_scope>
+        <sys_update_name>sys_wizard_answer_9cf978e82b5766100079f9355e91bf8f</sys_update_name>
+        <sys_updated_by>andi.shan@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-08 03:44:10</sys_updated_on>
+        <table/>
+        <target_url>x_thl_00_000_00001_tr_task.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+</record_update>

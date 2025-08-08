@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="b0c974e82b5766100079f9355e91bfed" extends="x_thl_phd_core_tr_variables" label="Taiyo Core Variables" max_length="40" name="x_thl_00_000_00001_tr_core_variables" type="collection"/>
+</database>
